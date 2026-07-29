@@ -1,0 +1,15 @@
+# Compiled class files
+*.class
+bin/
+
+# Eclipse metadata
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database (contains local/test data)
+*.db
